@@ -271,12 +271,6 @@
         padding-right: 0px;
     }
 
-    /* fixes weird padding issue when searching for an app */
-    .sideFilterContainer_efZcjx {
-        position: fixed;
-        top: 57px;
-    }
-
     /* allows back button on discover pages to be clickable */
     & .iconButton_Y0eJLL {
         -webkit-app-region: no-drag;
