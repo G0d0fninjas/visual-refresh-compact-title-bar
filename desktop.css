@@ -160,6 +160,13 @@
             & > .title_3zSH5d {
                 display: none;
             }
+
+            /* reposition the back buttons */
+            & > .leading_3zSH5d .backForwardButtons_nS9Yqn {
+                position: fixed;
+                left: 0;
+                top: 0;
+            }
         }
 
         &:has(> div.notice_Q02kKo) {
